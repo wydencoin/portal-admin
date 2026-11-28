@@ -1,0 +1,76 @@
+/*
+ * Identidade visual WydenCoin — tokens de design.
+ * Fonte única de cores, tipografia, raios e espaçamentos. Os componentes em
+ * src/components/ui usam só estas variáveis: para mudar a marca, mude aqui.
+ * (Mesmo arquivo nos dois portais: portal-aluno e portal-admin.)
+ */
+:root {
+  /* Tinta e superfícies */
+  --cor-tinta: #13201c;
+  --cor-texto-suave: #56625c;
+  --cor-linha: #dce2dd;
+  --cor-fundo: #f4f6f3;
+  --cor-fundo-tabela: #fafbfa;
+  --cor-superficie: #ffffff;
+  --cor-borda-campo: #b9c3bd;
+  --cor-borda-botao: #c3ccc6;
+  --cor-desabilitado: #e6eae7;
+
+  /* Marca: verde (ESG) */
+  --cor-primaria: #0f5c4a;
+  --cor-primaria-escura: #0f3d33;
+  --cor-primaria-clara: #e3f0eb;
+  --cor-menu-texto: #d7e7e1;
+  --cor-menu-subtexto: #bfd6ce;
+  --cor-menu-ativo: rgba(255, 255, 255, 0.14);
+
+  /* Moeda (WC): dourado — usar só no que é moeda */
+  --cor-moeda: #e8a33d;
+  --cor-moeda-escura: #7a4e00;
+  --cor-moeda-clara: #fdf1d8;
+
+  /* Estados */
+  --cor-sucesso: #1f7a4d;
+  --cor-erro: #b3261e;
+  --cor-erro-clara: #fbe9e7;
+  --cor-erro-borda: #e5b5b1;
+  --cor-info: #1e5aa8;
+  --cor-info-clara: #e7eef8;
+  --cor-neutra-clara: #eceFec;
+
+  /* Tipografia */
+  --fonte-texto: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fonte-titulo: "Space Grotesk", "Inter", system-ui, sans-serif;
+  --texto-xs: 12px;
+  --texto-sm: 13px;
+  --texto-md: 14px;
+  --texto-base: 15px;
+  --texto-lg: 17px;
+  --titulo-sm: 18px;
+  --titulo-md: 20px;
+  --titulo-lg: 26px;
+  --titulo-xl: 30px;
+
+  /* Raios */
+  --raio-sm: 6px;
+  --raio: 10px;
+  --raio-md: 12px;
+  --raio-lg: 14px;
+  --raio-xl: 18px;
+  --raio-pilula: 999px;
+
+  /* Espaços */
+  --esp-1: 4px;
+  --esp-2: 8px;
+  --esp-3: 12px;
+  --esp-4: 16px;
+  --esp-5: 20px;
+  --esp-6: 24px;
+  --esp-8: 32px;
+  --esp-12: 48px;
+
+  /* Medidas */
+  --alvo-toque: 44px;
+  --largura-conteudo: 1120px;
+  --largura-menu: 232px;
+}

@@ -1,0 +1,100 @@
+/* Base: reset leve, tipografia e utilitários de layout. */
+@import "./tokens.css";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--cor-fundo);
+  color: var(--cor-tinta);
+  font-family: var(--fonte-texto);
+  font-size: var(--texto-base);
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--fonte-titulo);
+  line-height: 1.25;
+  color: var(--cor-tinta);
+}
+h1 { font-size: var(--titulo-xl); font-weight: 700; }
+h2 { font-size: var(--titulo-md); font-weight: 600; }
+h3 { font-size: var(--titulo-sm); font-weight: 600; }
+
+p { margin: 0; }
+
+a {
+  color: var(--cor-primaria);
+  font-weight: 600;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+code {
+  font-size: var(--texto-sm);
+  background: var(--cor-fundo);
+  padding: 3px 6px;
+  border-radius: var(--raio-sm);
+}
+
+:focus-visible {
+  outline: 3px solid var(--cor-moeda);
+  outline-offset: 2px;
+}
+
+/* Só para leitores de tela */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Utilitários de layout */
+.pilha { display: flex; flex-direction: column; gap: var(--esp-4); }
+.pilha--sm { gap: var(--esp-2); }
+.pilha--lg { gap: var(--esp-6); }
+.linha { display: flex; flex-wrap: wrap; align-items: center; gap: var(--esp-3); }
+.linha--entre { justify-content: space-between; }
+.linha--fim { justify-content: flex-end; }
+.linha--topo { align-items: flex-start; }
+.grade { display: grid; gap: var(--esp-4); grid-template-columns: repeat(auto-fit, minmax(var(--grade-min, 240px), 1fr)); }
+.dividir { display: flex; flex-wrap: wrap; gap: var(--esp-5); align-items: flex-start; }
+.dividir__principal { flex: 999 1 480px; min-width: 0; }
+.dividir__lateral { flex: 1 1 300px; min-width: 0; }
+.texto-suave { color: var(--cor-texto-suave); }
+.texto-sm { font-size: var(--texto-md); }
+.texto-xs { font-size: var(--texto-sm); }
+.texto-sucesso { color: var(--cor-sucesso); }
+.texto-erro { color: var(--cor-erro); }
+.forte { font-weight: 700; }
+.rotulo-secao {
+  font-size: var(--texto-xs);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cor-texto-suave);
+}

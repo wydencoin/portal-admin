@@ -1,0 +1,68 @@
+/* Moldura do Portal Administrativo: menu lateral + conteúdo. */
+.pular-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 10;
+  padding: 10px 14px;
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+}
+.pular-link:focus { left: 8px; }
+
+.admin { min-height: 100vh; display: flex; }
+.admin-menu {
+  flex: 0 0 var(--largura-menu);
+  background: var(--cor-primaria-escura);
+  color: #fff;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+.admin-menu__topo { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 6px; }
+.admin-menu__sair { color: var(--cor-menu-texto); }
+.admin-menu__nav { display: flex; flex-direction: column; gap: var(--esp-1); }
+.admin-menu__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: var(--alvo-toque);
+  padding: 0 12px;
+  border-radius: var(--raio);
+  color: var(--cor-menu-texto);
+  font-weight: 500;
+  text-decoration: none;
+}
+.admin-menu__item:hover { background: rgba(255, 255, 255, 0.08); }
+.admin-menu__item.active { background: var(--cor-menu-ativo); color: #fff; font-weight: 600; }
+.admin-menu__usuario {
+  margin-top: auto;
+  padding: 12px;
+  border-radius: var(--raio-md);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: var(--texto-sm);
+  color: #cfe2db;
+}
+.admin-menu__usuario b { color: #fff; }
+
+.marca { display: inline-flex; align-items: center; gap: 10px; color: #fff; }
+.marca__texto { display: flex; flex-direction: column; }
+.marca__nome { font-family: var(--fonte-titulo); font-size: 19px; font-weight: 700; line-height: 1.1; }
+.marca__sub { font-size: var(--texto-xs); color: var(--cor-menu-subtexto); }
+
+.admin-conteudo { flex: 1 1 auto; min-width: 0; padding: 28px 24px 48px; }
+.admin-conteudo__largura { max-width: var(--largura-conteudo); margin: 0 auto; }
+
+/* Tablet e celular: menu vira faixa no topo, itens lado a lado */
+@media (max-width: 860px) {
+  .admin { flex-direction: column; }
+  .admin-menu { position: static; height: auto; flex-basis: auto; gap: 12px; padding: 14px; }
+  .admin-menu__nav { flex-direction: row; flex-wrap: wrap; }
+  .admin-menu__item { flex: 1 1 180px; }
+  .admin-menu__usuario { display: none; }
+  .admin-conteudo { padding: 20px 16px 40px; }
+}

@@ -1,0 +1,28 @@
+/* Componentes do domínio administrativo. */
+.etapas { list-style: none; margin: 0; padding: 18px 20px; display: flex; flex-wrap: wrap; gap: var(--esp-3); }
+.etapa { flex: 1 1 150px; display: flex; align-items: center; gap: 10px; color: var(--cor-texto-suave); font-weight: 500; }
+.etapa__marca {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  border: 2px solid var(--cor-borda-campo);
+  font-weight: 600;
+}
+.etapa--feita { color: var(--cor-tinta); }
+.etapa--feita .etapa__marca { background: var(--cor-primaria); border-color: var(--cor-primaria); color: #fff; }
+.etapa--atual { color: var(--cor-tinta); font-weight: 700; }
+.etapa--atual .etapa__marca { border-color: var(--cor-primaria); color: var(--cor-primaria); }
+
+.leitor-qr { position: relative; border-radius: var(--raio-md); overflow: hidden; background: #000; }
+.leitor-qr video { display: block; width: 100%; max-height: 320px; object-fit: cover; }
+.leitor-qr__mira {
+  position: absolute;
+  inset: 15% 25%;
+  border: 3px solid var(--cor-moeda);
+  border-radius: var(--raio-md);
+  pointer-events: none;
+}

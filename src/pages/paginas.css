@@ -1,0 +1,48 @@
+/* Estilos específicos das telas administrativas. */
+
+/* Entrar */
+.login-admin { min-height: 100vh; padding: 48px 20px; display: flex; align-items: center; justify-content: center; }
+.login-admin__coluna { width: 100%; max-width: 440px; }
+.login-admin__marca { display: inline-flex; align-items: center; gap: 12px; align-self: center; }
+.login-admin__marca b { font-family: var(--fonte-titulo); font-size: var(--titulo-lg); line-height: 1.1; }
+
+/* Formulários em duas colunas que viram uma no celular */
+.grade-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--esp-3); }
+@media (max-width: 420px) {
+  .grade-2 { grid-template-columns: 1fr; }
+}
+
+/* Importar */
+.arquivo { display: flex; gap: var(--esp-3); align-items: center; padding: var(--esp-3); border-radius: var(--raio-md); background: var(--cor-fundo); }
+.zona-envio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--esp-2);
+  padding: var(--esp-5);
+  border: 2px dashed var(--cor-borda-campo);
+  border-radius: var(--raio-md);
+  text-align: center;
+  color: var(--cor-texto-suave);
+  font-size: var(--texto-md);
+  cursor: pointer;
+}
+.zona-envio:hover,
+.zona-envio:focus-within { border-color: var(--cor-primaria); }
+.link-botao { padding: 0; border: 0; background: none; color: var(--cor-moeda-escura); font-weight: 600; text-decoration: underline; cursor: pointer; }
+.lista-simples { margin: 8px 0 0; padding-left: 18px; }
+
+/* Ações ESG */
+.acao-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 14px;
+  border-radius: var(--raio-md);
+  border: 1px solid var(--cor-linha);
+  background: var(--cor-superficie);
+  text-align: left;
+  cursor: pointer;
+}
+.acao-item[aria-pressed="true"] { border: 2px solid var(--cor-primaria); padding: 13px; }
